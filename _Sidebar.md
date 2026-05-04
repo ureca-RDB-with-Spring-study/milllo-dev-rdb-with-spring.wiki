@@ -14,5 +14,5 @@
 - [데이터 조회 실습]()
 
 #### 집계 및 그룹핑
-- [집계 및 그룹핑 이론]()
+- [집계 및 그룹핑 이론](https://github.com/ureca-RDB-with-Spring-study/milllo-dev-rdb-with-spring/wiki/%EC%A7%91%EA%B3%84-%EB%B0%8F-%EA%B7%B8%EB%A3%B9%ED%95%91-%EC%9D%B4%EB%A1%A0)
 - [집계 및 그룹핑 실습]()
