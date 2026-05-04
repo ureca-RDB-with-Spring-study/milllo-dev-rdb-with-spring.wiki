@@ -10,7 +10,7 @@
 - [조회 및 정렬 실습]()
 
 #### 데이터 가공
-- [데이터 가공 이론]()
+- [데이터 가공 이론](https://github.com/ureca-RDB-with-Spring-study/milllo-dev-rdb-with-spring/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B0%80%EA%B3%B5-%EC%9D%B4%EB%A1%A0)
 - [데이터 조회 실습]()
 
 #### 집계 및 그룹핑
