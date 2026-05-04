@@ -2,7 +2,7 @@
 
 ### Week 1
 #### 데이터 관리
-- [데이터 관리 이론]()
+- [데이터 관리 이론](https://github.com/ureca-RDB-with-Spring-study/milllo-dev-rdb-with-spring/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B4%80%EB%A6%AC-%EC%9D%B4%EB%A1%A0)
 - [데이터 관리 실습]()
 
 #### 조회 및 정렬
