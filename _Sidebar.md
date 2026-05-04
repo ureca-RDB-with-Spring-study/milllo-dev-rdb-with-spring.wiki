@@ -6,7 +6,7 @@
 - [데이터 관리 실습]()
 
 #### 조회 및 정렬
-- [조회 및 정렬 이론]()
+- [조회 및 정렬 이론](https://github.com/ureca-RDB-with-Spring-study/milllo-dev-rdb-with-spring/wiki/%EC%A1%B0%ED%9A%8C-%EB%B0%8F-%EC%A0%95%EB%A0%AC-%EC%9D%B4%EB%A1%A0)
 - [조회 및 정렬 실습]()
 
 #### 데이터 가공
