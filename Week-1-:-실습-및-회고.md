@@ -55,5 +55,45 @@ ON DELETE SET NULL;
 - 고객 데이터 삭제되는 시점에 `orders`테이블의 외래키인 `customer_id`를 `NULL`로 바뀌도록 한다
 - 위와 같이 테이블을 설정할 경우 고객 데이터 삭제 시 자동으로 `customer_id`가 `NULL`로 바뀌며, 판매량 집계는 `customer_id`가 없어도 가능해진다
 
-## 집계 및 
+## 집계 및 그룹핑
+### SQL 실행순서
+```
+FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY
+```
+- `WHERE`은 **행 단위**필터 -> 집계 전
+- `HAVING`은 **그룹 단위**필터 -> 집계 후
+- `WHERE`절에 집계함수 사용하면 에러난다
 
+### 실습
+```sql
+-- 에러: WHERE에 집계 함수 사용할 수 없음
+SELECT customer_id, SUM(total_price)
+FROM orders
+WHERE SUM(total_price) >= 1000000
+GROUP BY customer_id;
+
+-- HAVING으로 해야 한다
+SELECT customer_id, SUM(total_price)
+FROM orders
+GROUP BY customer_id
+HAVING SUM(total_price) >= 1000000;
+```
+
+### 실습 : 효율적인 조회
+#### case 1 : `HAVING`만 사용해보기
+```sql
+SELECT customer_id, COUNT(*) AS 주문건수
+FROM orders
+GROUP BY customer_id
+HAVING customer_id = 1; -- 집계 후 필터링
+-- orders 전체 스캔 -> GROUP BY로 전체 그룹화 -> HAVING으로 그룹 필터링
+```
+
+#### case 2 : `WHERE` + `HAVING`
+```sql
+SELECT customer_id, COUNT(*) AS 주문건수
+FROM orders
+WHERE product_id = 1 -- 집계 전 먼저 필터링
+GROUP BY customer_id
+HAVING COUNT(*) >= 1; -- 줄어든 데이터 기반 그룹 필터링 진행
+```
