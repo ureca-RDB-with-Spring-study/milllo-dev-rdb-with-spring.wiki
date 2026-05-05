@@ -78,22 +78,3 @@ FROM orders
 GROUP BY customer_id
 HAVING SUM(total_price) >= 1000000;
 ```
-
-### 실습 : 효율적인 조회
-#### case 1 : `HAVING`만 사용해보기
-```sql
-SELECT customer_id, COUNT(*) AS 주문건수
-FROM orders
-GROUP BY customer_id
-HAVING customer_id = 1; -- 집계 후 필터링
--- orders 전체 스캔 -> GROUP BY로 전체 그룹화 -> HAVING으로 그룹 필터링
-```
-
-#### case 2 : `WHERE` + `HAVING`
-```sql
-SELECT customer_id, COUNT(*) AS 주문건수
-FROM orders
-WHERE product_id = 1 -- 집계 전 먼저 필터링
-GROUP BY customer_id
-HAVING COUNT(*) >= 1; -- 줄어든 데이터 기반 그룹 필터링 진행
-```
