@@ -55,5 +55,5 @@ ON DELETE SET NULL;
 - 고객 데이터 삭제되는 시점에 `orders`테이블의 외래키인 `customer_id`를 `NULL`로 바뀌도록 한다
 - 위와 같이 테이블을 설정할 경우 고객 데이터 삭제 시 자동으로 `customer_id`가 `NULL`로 바뀌며, 판매량 집계는 `customer_id`가 없어도 가능해진다
 
-
+## 집계 및 
 
