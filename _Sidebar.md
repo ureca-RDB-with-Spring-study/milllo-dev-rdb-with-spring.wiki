@@ -9,4 +9,4 @@
 
 ### Week 2
 - [JOIN 이론](https://github.com/ureca-RDB-with-Spring-study/milllo-dev-rdb-with-spring/wiki/JOIN-%EC%9D%B4%EB%A1%A0)
-- [Week2: 실습 및 회고]()
+- [Week2: 실습 및 회고](https://github.com/ureca-RDB-with-Spring-study/milllo-dev-rdb-with-spring/wiki/Week2:-%EC%8B%A4%EC%8A%B5-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
